@@ -1,0 +1,40 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mainLeft" x1="123" y1="110" x2="760" y2="886" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6F3B68"/>
+      <stop offset="1" stop-color="#4C263F"/>
+    </linearGradient>
+    <linearGradient id="mainRight" x1="760" y1="89" x2="978" y2="767" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A45AA0"/>
+      <stop offset="1" stop-color="#854B84"/>
+    </linearGradient>
+    <radialGradient id="innerGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 474) rotate(90) scale(245 315)">
+      <stop offset="0" stop-color="#7D3E72"/>
+      <stop offset="1" stop-color="#221522"/>
+    </radialGradient>
+    <linearGradient id="fold" x1="805" y1="843" x2="967" y2="681" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E798FF"/>
+      <stop offset="1" stop-color="#C75BF1"/>
+    </linearGradient>
+    <filter id="softShadow" x="18" y="39" width="988" height="953" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="18" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+    <filter id="innerShadow" x="271" y="276" width="502" height="420" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <path d="M119 88H774V880H119C68.19 880 27 838.81 27 788V180C27 129.19 68.19 88 119 88Z" fill="url(#mainLeft)"/>
+    <path d="M774 88H882C945.513 88 997 139.487 997 203V722L858 880H774V88Z" fill="url(#mainRight)"/>
+    <path d="M858 880V722H997L858 880Z" fill="url(#fold)"/>
+  </g>
+
+  <path d="M271 266H768C790.091 266 808 283.909 808 306V704H271C248.909 704 231 686.091 231 664V306C231 283.909 248.909 266 271 266Z" fill="#000000"/>
+  <path d="M271 266H768C790.091 266 808 283.909 808 306V704H271C248.909 704 231 686.091 231 664V306C231 283.909 248.909 266 271 266Z" stroke="#FFFFFF" stroke-width="3"/>
+
+  <g filter="url(#innerShadow)">
+    <rect x="290" y="329" width="446" height="438" rx="35" fill="url(#innerGlow)"/>
+    <rect x="290" y="329" width="446" height="438" rx="35" stroke="#FFFFFF" stroke-width="3"/>
+  </g>
+</svg>
